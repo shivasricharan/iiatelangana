@@ -15,17 +15,9 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "The Indian Institute of Architects, Telangana Chapter & TAF",
-  description:
-    "Join us for the Telangana Architecture Festival — a grand celebration of architecture, design, and professional excellence by the Indian Institute of Architects, Telangana Chapter. June 12, 2026.",
-  keywords:
-    "Telangana Architecture Festival, IIA, Indian Institute of Architects, TAF 2026, Architecture, Hyderabad",
-  openGraph: {
-    title: "Telangana Architecture Festival 2026",
-    description:
-      "A grand celebration of architecture and design. June 12, 2026 | IIA Telangana Chapter",
-    type: "website",
-  },
+  title: "IIA Telangana Chapter — Rooted in Legacy. Designed for Tomorrow.",
+  description: "Indian Institute of Architects — Telangana Chapter. Honouring our architectural heritage. Enabling meaningful connections. Creating new possibilities for the profession.",
+  openGraph: { title: "IIA Telangana Chapter", description: "Rooted in Legacy. Designed for Tomorrow.", type: "website" },
 };
 
 export default function RootLayout({
