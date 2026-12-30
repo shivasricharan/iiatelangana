@@ -14,7 +14,6 @@ export default function Home() {
     <p className="copy"><span>Honouring our architectural heritage.</span><span>Enabling meaningful connections.</span><span>Creating new possibilities for the profession.</span></p>
   </section>
   <div className="status"><div className="rule" aria-hidden="true"></div>A new digital experience<br /> is taking shape.<div className="contact">For enquiries and communication<br /><a href="mailto:reach@iiatelangana.com">reach@iiatelangana.com</a></div></div>
-  <div className="credit">Architectural illustration inspired by Kakatiya Kala Thoranam</div>
 </main>
   );
 }
